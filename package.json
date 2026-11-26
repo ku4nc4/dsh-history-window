@@ -1,0 +1,56 @@
+{
+  "name": "dsh-history-window",
+  "version": "1.0.0",
+  "description": "Shrink the initial session-history page so opening an old DSH session renders fewer turns before the transcript appears.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "docs"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "external": [
+        "@deepseek-ai/dsh-api-session-controller"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "performance",
+    "session",
+    "history"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ku4nc4/dsh-history-window.git"
+  },
+  "homepage": "https://github.com/ku4nc4/dsh-history-window#readme",
+  "bugs": {
+    "url": "https://github.com/ku4nc4/dsh-history-window/issues"
+  },
+  "author": "ku4nc4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  }
+}
