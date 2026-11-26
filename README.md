@@ -21,15 +21,14 @@ instead. Everything else is untouched:
 
 ## Install
 
-From GitHub:
-
 ```sh
-dsh plugin --profile web add github:ku4nc4/dsh-history-window
+dsh plugin --profile web add dsh-history-window
 pm2 restart dsh     # the module table is read at boot
 ```
 
-Then reload the page. To develop against a local checkout, use
-`dsh plugin --profile web add link:/path/to/dsh-history-window` instead.
+Then reload the page. From GitHub instead of npm:
+`dsh plugin --profile web add github:ku4nc4/dsh-history-window`. To develop against a local
+checkout: `dsh plugin --profile web add link:/path/to/dsh-history-window`.
 
 Requirements: dsh `>=0.2.2-rc.1 <0.3.0-0`. The bundle declares `dsh.bundle`, so it is installable
 with `dsh plugin add` like any other plugin.
@@ -39,8 +38,8 @@ with `dsh plugin add` like any other plugin.
 The bundle is a normal profile bundle. Disable and re-enable it from the plugin manager, or:
 
 ```sh
-dsh plugin --profile web remove dsh-history-window                              # off
-dsh plugin --profile web add github:ku4nc4/dsh-history-window                   # on
+dsh plugin --profile web remove dsh-history-window     # off
+dsh plugin --profile web add dsh-history-window        # on
 ```
 
 Disabling restores the stock page size at the next boot (the prototype patch is removed when the
